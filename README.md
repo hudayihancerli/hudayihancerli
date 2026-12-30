@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/hudayi.space-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="hudayi.space" />
   </a>
   <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=quick_contact&preset=github&service=other&step=2#brief">
-    <img src="https://img.shields.io/badge/H%C4%B1zl%C4%B1%20Mesaj%20G%C3%B6nder-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="Hızlı Mesaj Gönder" />
+    <img src="https://img.shields.io/badge/%C4%B0%C5%9F%20%26%20Proje%20Teklifi%20%E2%86%97-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="İş & Proje Teklifi" />
   </a>
   <a href="https://www.linkedin.com/in/mahmuthudayihancerli">
     <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" />
@@ -142,7 +142,7 @@ Aşağıdaki alanlardan birine tıkladığında doğrudan **[hudayi.space](https
     <img src="https://img.shields.io/badge/API%20%2F%20Entegrasyon%20%E2%86%97-0d1117?style=for-the-badge&logo=fastapi&logoColor=a371f7" alt="API / Entegrasyon" />
   </a>
   <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_other&preset=github&service=other&step=2#brief">
-    <img src="https://img.shields.io/badge/Genel%20Mesaj%20%E2%86%97-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="Genel Mesaj" />
+    <img src="https://img.shields.io/badge/Teklif%20Al%20%E2%86%97-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="Teklif Al" />
   </a>
 </p>
 

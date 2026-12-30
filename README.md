@@ -12,10 +12,15 @@
   <a href="https://hudayi.space">
     <img src="https://img.shields.io/badge/hudayi.space-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="hudayi.space" />
   </a>
-  <a href="https://github.com/hudayihancerli?tab=repositories">
-    <img src="https://img.shields.io/badge/Projeler-0d1117?style=for-the-badge&logo=github&logoColor=e6edf3" alt="Projeler" />
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=quick_contact&preset=github&service=other&step=2#brief">
+    <img src="https://img.shields.io/badge/H%C4%B1zl%C4%B1%20Mesaj%20G%C3%B6nder-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="Hızlı Mesaj Gönder" />
   </a>
-  <img src="https://img.shields.io/badge/Gaziantep%2C%20TR-0d1117?style=for-the-badge&logo=openstreetmap&logoColor=a371f7" alt="Gaziantep, TR" />
+  <a href="https://www.linkedin.com/in/mahmuthudayihancerli">
+    <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/hancerlihudayi">
+    <img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3" alt="X" />
+  </a>
 </p>
 
 ---
@@ -115,4 +120,32 @@
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
     <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D İzometrik Katkı Grafiği" width="100%" />
   </picture>
+</p>
+
+---
+
+### Birlikte Çalışalım
+
+Aşağıdaki alanlardan birine tıkladığında doğrudan **[hudayi.space](https://hudayi.space)** üzerindeki mesaj formuna geçer; konu ve mesaj hazır olarak açılır — sadece **adını ve e-posta adresini** yazıp göndermen yeterlidir:
+
+<p align="center">
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_web&preset=github&service=web&step=2#brief">
+    <img src="https://img.shields.io/badge/Web%20Projesi%20%E2%86%97-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Web Projesi" />
+  </a>
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_mobile&preset=github&service=mobile&step=2#brief">
+    <img src="https://img.shields.io/badge/Mobil%20Uygulama%20%E2%86%97-0d1117?style=for-the-badge&logo=android&logoColor=a371f7" alt="Mobil Uygulama" />
+  </a>
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_desktop&preset=github&service=desktop&step=2#brief">
+    <img src="https://img.shields.io/badge/Masa%C3%BCst%C3%BC%20Yaz%C4%B1l%C4%B1m%C4%B1%20%E2%86%97-0d1117?style=for-the-badge&logo=linux&logoColor=58a6ff" alt="Masaüstü Yazılımı" />
+  </a>
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_api&preset=github&service=api&step=2#brief">
+    <img src="https://img.shields.io/badge/API%20%2F%20Entegrasyon%20%E2%86%97-0d1117?style=for-the-badge&logo=fastapi&logoColor=a371f7" alt="API / Entegrasyon" />
+  </a>
+  <a href="https://hudayi.space/?utm_source=github&utm_medium=profile&utm_campaign=cta_other&preset=github&service=other&step=2#brief">
+    <img src="https://img.shields.io/badge/Genel%20Mesaj%20%E2%86%97-1f6feb?style=for-the-badge&logo=maildotru&logoColor=ffffff" alt="Genel Mesaj" />
+  </a>
+</p>
+
+<p align="center">
+  Doğrudan e-posta: <a href="mailto:ben@hudayi.space"><strong>ben@hudayi.space</strong></a>
 </p>

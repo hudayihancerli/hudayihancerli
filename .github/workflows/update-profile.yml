@@ -34,14 +34,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Generate contribution snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake-light.svg
-            assets/snake-dark.svg?palette=github-dark
-
       - name: Commit & push updated SVGs
         run: |
           git config user.name "github-actions[bot]"
@@ -51,5 +43,5 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: update profile stats, 3D contrib, activity graph, and snake"
+          git commit -m "chore: update profile stats, 3D contrib, and activity graph"
           git push

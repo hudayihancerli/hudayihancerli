@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Dil Dağılımı">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="24" y="54" width="447" height="10" rx="5" />
+    </clipPath>
+    <style>
+      .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .lang { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+      .pct { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#0d1117" stroke="#21262d" />
+
+  <text x="24" y="34" class="title">En Çok Kullanılan Diller</text>
+  <text x="471" y="34" text-anchor="end" class="sub">17 repo · kod bazlı</text>
+
+  <!-- Stacked proportional bar (width = 447) -->
+  <g clip-path="url(#bar-clip)">
+    <rect x="24"     y="54" width="124.7" height="10" fill="#3178c6" />
+    <rect x="148.7"  y="54" width="110.9" height="10" fill="#9b4f96" />
+    <rect x="259.6"  y="54" width="96.1"  height="10" fill="#e34c26" />
+    <rect x="355.7"  y="54" width="76.4"  height="10" fill="#f1e05a" />
+    <rect x="432.1"  y="54" width="23.7"  height="10" fill="#663399" />
+    <rect x="455.8"  y="54" width="7.2"   height="10" fill="#3572a5" />
+    <rect x="463.0"  y="54" width="8.0"   height="10" fill="#6e7681" />
+  </g>
+
+  <!-- Column 1 -->
+  <circle cx="30" cy="92" r="5" fill="#3178c6" />
+  <text x="43" y="96" class="lang">TypeScript</text>
+  <text x="220" y="96" text-anchor="end" class="pct">27.9%</text>
+
+  <circle cx="30" cy="118" r="5" fill="#9b4f96" />
+  <text x="43" y="122" class="lang">C#</text>
+  <text x="220" y="122" text-anchor="end" class="pct">24.8%</text>
+
+  <circle cx="30" cy="144" r="5" fill="#e34c26" />
+  <text x="43" y="148" class="lang">HTML</text>
+  <text x="220" y="148" text-anchor="end" class="pct">21.5%</text>
+
+  <circle cx="30" cy="170" r="5" fill="#f1e05a" />
+  <text x="43" y="174" class="lang">JavaScript</text>
+  <text x="220" y="174" text-anchor="end" class="pct">17.1%</text>
+
+  <!-- Column 2 -->
+  <circle cx="272" cy="92" r="5" fill="#663399" />
+  <text x="285" y="96" class="lang">CSS</text>
+  <text x="471" y="96" text-anchor="end" class="pct">5.3%</text>
+
+  <circle cx="272" cy="118" r="5" fill="#3572a5" />
+  <text x="285" y="122" class="lang">Python</text>
+  <text x="471" y="122" text-anchor="end" class="pct">1.6%</text>
+
+  <circle cx="272" cy="144" r="5" fill="#6e7681" />
+  <text x="285" y="148" class="lang">Kotlin / Shell / C / EJS</text>
+  <text x="471" y="148" text-anchor="end" class="pct">1.8%</text>
+
+  <text x="272" y="174" class="sub">Son 1 yıl: 210 katkı · 183 commit</text>
+</svg>

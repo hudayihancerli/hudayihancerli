@@ -21,6 +21,13 @@
   <a href="https://x.com/hancerlihudayi">
     <img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3" alt="X" />
   </a>
+  <a href="https://hudayi.space">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://hudayi.space/api/badge/views.svg?source=github&amp;theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://hudayi.space/api/badge/views.svg?source=github&amp;theme=light" />
+      <img src="https://hudayi.space/api/badge/views.svg?source=github&amp;theme=dark" alt="Toplam Görüntüleme" />
+    </picture>
+  </a>
 </p>
 
 ---

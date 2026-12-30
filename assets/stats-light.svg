@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub Özeti">
+  <defs>
+    <linearGradient id="accent-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="100%" stop-color="#8250df" />
+    </linearGradient>
+    <style>
+      .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+      .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+      .kpi-val { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+      .kpi-val-accent { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+      .kpi-lbl { font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+      .sec-lbl { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #24292f; }
+      .wd { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #59636e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#f6f8fa" stroke="#d0d7de" />
+
+  <text x="24" y="34" class="title">GitHub Özeti</text>
+  <text x="471" y="34" text-anchor="end" class="sub">Son 1 yıl · otomatik</text>
+
+  <!-- 2x2 KPI tiles -->
+  <rect x="24" y="50" width="120" height="58" rx="8" fill="#ffffff" stroke="#d8dee4" />
+  <text x="36" y="77" class="kpi-val-accent">223</text>
+  <text x="36" y="96" class="kpi-lbl">Toplam Katkı</text>
+
+  <rect x="154" y="50" width="120" height="58" rx="8" fill="#ffffff" stroke="#d8dee4" />
+  <text x="166" y="77" class="kpi-val">203</text>
+  <text x="166" y="96" class="kpi-lbl">Commit</text>
+
+  <rect x="24" y="118" width="120" height="58" rx="8" fill="#ffffff" stroke="#d8dee4" />
+  <text x="36" y="145" class="kpi-val">19</text>
+  <text x="36" y="164" class="kpi-lbl">Repo · 156 takipçi</text>
+
+  <rect x="154" y="118" width="120" height="58" rx="8" fill="#ffffff" stroke="#d8dee4" />
+  <text x="166" y="145" class="kpi-val">5 gün</text>
+  <text x="166" y="164" class="kpi-lbl">En Uzun Seri (şu an 3)</text>
+
+  <!-- Vertical divider -->
+  <line x1="289" y1="52" x2="289" y2="174" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Weekly rhythm mini chart -->
+  <text x="304" y="64" class="sec-lbl">Haftalık Ritim</text>
+  <text x="471" y="64" text-anchor="end" class="sub">En aktif: Çarşamba</text>
+  <rect x="304" y="124.6" width="13" height="23.4" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="310.5" y="164" text-anchor="middle" class="wd">Pzt</text><rect x="328" y="114.1" width="13" height="33.9" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="334.5" y="164" text-anchor="middle" class="wd">Sal</text><rect x="352" y="82.0" width="13" height="66.0" rx="3.5" fill="url(#accent-v)" /><text x="358.5" y="164" text-anchor="middle" class="wd">Çar</text><rect x="376" y="126.3" width="13" height="21.7" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="382.5" y="164" text-anchor="middle" class="wd">Per</text><rect x="400" y="129.8" width="13" height="18.2" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="406.5" y="164" text-anchor="middle" class="wd">Cum</text><rect x="424" y="135.8" width="13" height="12.2" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="430.5" y="164" text-anchor="middle" class="wd">Cmt</text><rect x="448" y="129.8" width="13" height="18.2" rx="3.5" fill="#eaeef2" stroke="#d8dee4" stroke-width="0.75" /><text x="454.5" y="164" text-anchor="middle" class="wd">Paz</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Son 30 Gün Aktivitesi">
+  <defs>
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="100%" stop-color="#8250df" />
+    </linearGradient>
+    <linearGradient id="area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0.00" />
+    </linearGradient>
+    <style>
+      .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+      .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #59636e; }
+      .axis { font: 400 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #59636e; }
+      .callout { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0969da; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="239" rx="10" fill="#f6f8fa" stroke="#d0d7de" />
+
+  <text x="24" y="34" class="title">Son 30 Gün Aktivitesi</text>
+  <text x="976" y="34" text-anchor="end" class="sub">1 Ara – 30 Ara  ·  Toplam 72 katkı</text>
+
+  <line x1="58" y1="198.0" x2="970" y2="198.0" stroke="#d8dee4" stroke-width="1" /><text x="48" y="201.5" text-anchor="end" class="axis">0</text><line x1="58" y1="164.0" x2="970" y2="164.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4" /><text x="48" y="167.5" text-anchor="end" class="axis">9</text><line x1="58" y1="130.0" x2="970" y2="130.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4" /><text x="48" y="133.5" text-anchor="end" class="axis">18</text><line x1="58" y1="96.0" x2="970" y2="96.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4" /><text x="48" y="99.5" text-anchor="end" class="axis">26</text><line x1="58" y1="62.0" x2="970" y2="62.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4" /><text x="48" y="65.5" text-anchor="end" class="axis">35</text>
+  <text x="58.0" y="224" text-anchor="start" class="axis">1 Ara</text><text x="215.2" y="224" text-anchor="middle" class="axis">6 Ara</text><text x="372.5" y="224" text-anchor="middle" class="axis">11 Ara</text><text x="529.7" y="224" text-anchor="middle" class="axis">16 Ara</text><text x="687.0" y="224" text-anchor="middle" class="axis">21 Ara</text><text x="844.2" y="224" text-anchor="middle" class="axis">26 Ara</text><text x="970.0" y="224" text-anchor="end" class="axis">30 Ara</text>
+
+  <path d="M 58.0,198.0 C 68.5,157.8 79.0,77.5 89.4,77.5 C 99.9,77.5 110.4,143.0 120.9,163.0 C 131.4,183.1 141.9,198.0 152.3,198.0 C 162.8,198.0 173.3,198.0 183.8,198.0 C 194.3,198.0 204.8,198.0 215.2,198.0 C 225.7,198.0 236.2,198.0 246.7,198.0 C 257.2,198.0 267.7,198.0 278.1,198.0 C 288.6,198.0 299.1,198.0 309.6,198.0 C 320.1,198.0 330.6,192.2 341.0,190.2 C 351.5,188.3 362.0,186.3 372.5,186.3 C 383.0,186.3 393.4,198.0 403.9,198.0 C 414.4,198.0 424.9,198.0 435.4,198.0 C 445.9,198.0 456.3,198.0 466.8,198.0 C 477.3,198.0 487.8,198.0 498.3,198.0 C 508.8,198.0 519.2,198.0 529.7,198.0 C 540.2,198.0 550.7,198.0 561.2,198.0 C 571.7,198.0 582.1,198.0 592.6,198.0 C 603.1,198.0 613.6,198.0 624.1,198.0 C 634.6,198.0 645.0,190.2 655.5,190.2 C 666.0,190.2 676.5,198.0 687.0,198.0 C 697.4,198.0 707.9,198.0 718.4,198.0 C 728.9,198.0 739.4,198.0 749.9,198.0 C 760.3,198.0 770.8,194.1 781.3,194.1 C 791.8,194.1 802.3,198.0 812.8,198.0 C 823.2,198.0 833.7,198.0 844.2,198.0 C 854.7,198.0 865.2,198.0 875.7,198.0 C 886.1,198.0 896.6,181.8 907.1,174.7 C 917.6,167.6 928.1,155.3 938.6,155.3 C 949.0,155.3 959.5,165.6 970.0,170.8 L 970.0,198.0 L 58.0,198.0 Z" fill="url(#area-grad)" />
+  <path d="M 58.0,198.0 C 68.5,157.8 79.0,77.5 89.4,77.5 C 99.9,77.5 110.4,143.0 120.9,163.0 C 131.4,183.1 141.9,198.0 152.3,198.0 C 162.8,198.0 173.3,198.0 183.8,198.0 C 194.3,198.0 204.8,198.0 215.2,198.0 C 225.7,198.0 236.2,198.0 246.7,198.0 C 257.2,198.0 267.7,198.0 278.1,198.0 C 288.6,198.0 299.1,198.0 309.6,198.0 C 320.1,198.0 330.6,192.2 341.0,190.2 C 351.5,188.3 362.0,186.3 372.5,186.3 C 383.0,186.3 393.4,198.0 403.9,198.0 C 414.4,198.0 424.9,198.0 435.4,198.0 C 445.9,198.0 456.3,198.0 466.8,198.0 C 477.3,198.0 487.8,198.0 498.3,198.0 C 508.8,198.0 519.2,198.0 529.7,198.0 C 540.2,198.0 550.7,198.0 561.2,198.0 C 571.7,198.0 582.1,198.0 592.6,198.0 C 603.1,198.0 613.6,198.0 624.1,198.0 C 634.6,198.0 645.0,190.2 655.5,190.2 C 666.0,190.2 676.5,198.0 687.0,198.0 C 697.4,198.0 707.9,198.0 718.4,198.0 C 728.9,198.0 739.4,198.0 749.9,198.0 C 760.3,198.0 770.8,194.1 781.3,194.1 C 791.8,194.1 802.3,198.0 812.8,198.0 C 823.2,198.0 833.7,198.0 844.2,198.0 C 854.7,198.0 865.2,198.0 875.7,198.0 C 886.1,198.0 896.6,181.8 907.1,174.7 C 917.6,167.6 928.1,155.3 938.6,155.3 C 949.0,155.3 959.5,165.6 970.0,170.8" fill="none" stroke="url(#line-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <circle cx="89.4" cy="77.5" r="7" fill="#0969da" opacity="0.22" /><circle cx="89.4" cy="77.5" r="4" fill="#0969da" stroke="#f6f8fa" stroke-width="1.8" /><circle cx="120.9" cy="163.0" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="341.0" cy="190.2" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="372.5" cy="186.3" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="655.5" cy="190.2" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="781.3" cy="194.1" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="907.1" cy="174.7" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="938.6" cy="155.3" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" /><circle cx="970.0" cy="170.8" r="3" fill="#8250df" stroke="#f6f8fa" stroke-width="1.4" />
+  <rect x="101.4" y="66.5" width="133.6" height="22" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1" /><text x="168.2" y="81.0" text-anchor="middle" class="callout">Zirve: 31 (2 Ara)</text>
+</svg>

@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://hudayi.space">
-    <img src="./banner.gif" alt="Mahmut Hüdayi Hançerli — Bilgisayar Programcısı · TypeScript · C# / .NET · Gaziantep" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+      <img src="./banner-dark.svg" alt="Mahmut Hüdayi Hançerli — Bilgisayar Programcısı · TypeScript · C# / .NET · Gaziantep" width="100%" />
+    </picture>
   </a>
 </p>
 
